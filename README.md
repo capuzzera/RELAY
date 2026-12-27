@@ -1,4 +1,4 @@
-# RELAY for Apple silicon
+# RELAY
 
 RELAY is a standalone macOS desktop app (`RelayStudio.app`, with no web version or remote server). Your AI team turns a brief, attached images and style references into editable, layered files. RELAY's own editor is the workspace; exports open in Adobe After Effects, Premiere Pro, Illustrator, Photoshop and InDesign, or in ArtCraft's apps, as you choose. Each project keeps one conversation with its team, along with its attachments, style references, versions and files. The app runs on Apple silicon Macs. It declares macOS 13 as its minimum, but it has only been tested on the current macOS; earlier versions are untested. A release is ad hoc signed unless it was built with a Developer ID (see **Release**).
 
